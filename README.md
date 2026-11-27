@@ -1,1 +1,1 @@
-# WORKSHOP04
+# SEC-DIP--Coin-Detection-using-OpenCV-in-Python
